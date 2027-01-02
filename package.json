@@ -17,7 +17,7 @@
   },
   "devDependencies": {
     "eslint": "^9.39.5",
-    "eslint-config-etherpad": "^5.0.4",
+    "eslint-config-etherpad": "^5.0.5",
     "typescript": "~6.0.3"
   },
   "scripts": {
@@ -28,6 +28,6 @@
     "node": ">=22.0.0"
   },
   "dependencies": {
-    "ep_plugin_helpers": "^0.6.15"
+    "ep_plugin_helpers": "^0.6.16"
   }
 }
